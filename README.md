@@ -1,5 +1,9 @@
 Lumina
 ----------------------------------------------------------------------
+<p align="center">
+  <img src="docs/preview.gif" width="720" alt="Gameplay: level2 and levelboss">
+</p>
+
 ![image](https://github.com/user-attachments/assets/e7d0a8bb-c0d8-4a39-befe-86844e3159fc)
 ![image](https://github.com/user-attachments/assets/356fafe5-eec6-4aec-a24f-cb348edec001)
 
